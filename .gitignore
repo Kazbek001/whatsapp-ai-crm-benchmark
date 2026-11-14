@@ -31,3 +31,4 @@ Thumbs.db
 !/data/raw/test_run.jsonl
 !/data/raw/test_run.metadata.json
 *.gguf
+*.zip
