@@ -66,10 +66,14 @@ def latency_summary(group):
     low, high = interval(median_samples)
     return {
         "mean_ms": successful.mean(),
+        "sd_ms": successful.std(ddof=1),
         "median_ms": successful.median(),
+        "p25_ms": successful.quantile(0.25),
+        "p75_ms": successful.quantile(0.75),
         "median_ci_low_ms": low,
         "median_ci_high_ms": high,
         "p95_ms": successful.quantile(0.95),
+        "p99_ms": successful.quantile(0.99),
     }
 
 
