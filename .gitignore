@@ -32,3 +32,10 @@ Thumbs.db
 !/data/raw/test_run.metadata.json
 *.gguf
 *.zip
+*.partial
+*.py[cod]
+*.tar.gz
+*.safetensors
+*.pem
+.ruff_cache/
+runs/

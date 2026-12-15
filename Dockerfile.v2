@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY requirements-v2.txt .
+RUN pip install --no-cache-dir -r requirements-v2.txt
+COPY . .
+CMD ["python", "-m", "unittest", "discover", "-s", "tests", "-t", "."]

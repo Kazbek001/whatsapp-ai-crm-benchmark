@@ -1,0 +1,19 @@
+query_id,question,expected_intent,expected_case_ref,language
+C01,No demo please — what is the monthly rate?,pricing,,en
+C02,When can our team reach your helpline?,business_hours,,en
+C03,Put me through to a reseller,sales,,en
+C04,Can your platform import my address book?,information,,en
+C05,I can't open the billing page,support,,en
+C06,No sales or support please,fallback,,en
+C07,Сколько стоит лицензия без скидки?,pricing,,ru
+C08,Когда можно дозвониться?,business_hours,,ru
+C09,Хочу обсудить условия сотрудничества,sales,,ru
+C10,Где найти адрес филиала?,information,,ru
+C11,После оплаты не пришло письмо,support,,ru
+C12,Сколько минут в сутках?,fallback,,ru
+C13,Айлық бағасы қандай?,pricing,,kk
+C14,Кеңсе нешеде жабылады?,business_hours,,kk
+C15,Маған менеджер хабарлассын,sales,,kk
+C16,Бағдарлама қандай тілдерді қолдайды?,information,,kk
+C17,Төлем өтпей жатыр,support,,kk
+C18,Демо қажет емес,fallback,,kk

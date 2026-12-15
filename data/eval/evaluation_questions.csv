@@ -1,0 +1,109 @@
+query_id,question,expected_intent,expected_case_ref,language
+E001,What would I have to pay each month?,pricing,,en
+E002,Is there an extra charge for a second user?,pricing,,en
+E003,Could you send a quotation for ten seats?,pricing,,en
+E004,What's the fee to get started?,pricing,,en
+E005,Do you offer a cheaper plan for students?,pricing,,en
+E006,How much is the annual subscription?,pricing,,en
+E007,Could you show me your rates?,pricing,,en
+E008,Is the trail version free or paid?,pricing,,en
+E009,Can you give me a prce estimate?,pricing,,en
+E010,Are installation fees included in the total?,pricing,,en
+E011,Сколько стоит подключение?,pricing,,ru
+E012,Есть скидка при оплате за год?,pricing,,ru
+E013,Подскажите тариф для небольшой команды.,pricing,,ru
+E014,Нужно отдельно платить за настройку?,pricing,,ru
+E015,Сколько выйдет подписка на месяц?,pricing,,ru
+E016,Ай сайын қанша төлеймін?,pricing,,kk
+E017,Жеңілдік бар ма?,pricing,,kk
+E018,Қосылу ақысы қанша теңге?,pricing,,kk
+E019,When does your team start on Mondays?,business_hours,,en
+E020,Can I call someone after six this evening?,business_hours,,en
+E021,Does anybody work on public holidays?,business_hours,,en
+E022,Will anyone be at the desk on Sunday?,business_hours,,en
+E023,When do you close on Fridays?,business_hours,,en
+E024,What time can I reach you tomorrow?,business_hours,,en
+E025,Are you opn on weekends?,business_hours,,en
+E026,Do you have a lunch break?,business_hours,,en
+E027,Is somebody available at 8 a.m.?,business_hours,,en
+E028,When are you back after New Year?,business_hours,,en
+E029,До скольки вы сегодня работаете?,business_hours,,ru
+E030,В субботу кто-нибудь будет на месте?,business_hours,,ru
+E031,Во сколько вы начинаете отвечать утром?,business_hours,,ru
+E032,В праздники у вас выходной?,business_hours,,ru
+E033,Напишите график работы на следующую неделю.,business_hours,,ru
+E034,Бүгін нешеге дейін жұмыс істейсіздер?,business_hours,,kk
+E035,Жексенбіде жауап бересіздер ме?,business_hours,,kk
+E036,Таңертең сағат нешеде ашыласыздар?,business_hours,,kk
+E037,I'd like to arrange a product demo for our team.,sales,,en
+E038,Who can discuss a partnership with our company?,sales,,en
+E039,Please connect me with somebody about buying fifty licenses.,sales,,en
+E040,Can I book a call with a representative about an enterprise subscription?,sales,,en
+E041,I want to place a bulk order for our branches.,sales,,en
+E042,Can your commercial team call me back?,sales,,en
+E043,Who do I speak to about a business contract?,sales,,en
+E044,Please put me in touch with your salse team.,sales,,en
+E045,I'd like to set up a trial for a prospective corporate purchase.,sales,,en
+E046,Could someone walk our procurement team through the purchase process?,sales,,en
+E047,Хочу заказать демонстрацию для компании.,sales,,ru
+E048,С кем обсудить корпоративную закупку?,sales,,ru
+E049,Можете связать меня с отделом продаж?,sales,,ru
+E050,Нам нужно оформить договор на пятьдесят лицензий.,sales,,ru
+E051,Хочу договориться о встрече по партнёрству.,sales,,ru
+E052,Сату бөлімімен қалай байланысамын?,sales,,kk
+E053,Компаниямызға өнімді көрсетіп бере аласыз ба?,sales,,kk
+E054,Көтерме тапсырыс бергім келеді.,sales,,kk
+E055,Which file formats are accepted for attachments?,information,,en
+E056,Does the app work on Android tablets?,information,,en
+E057,Can I have two workspaces on one account?,information,,en
+E058,What features come with the standard plan?,information,,en
+E059,Where is your office located?,information,,en
+E060,What languages are available in the interface?,information,,en
+E061,Can this product connect to Salesforce?,information,,en
+E062,Is there a size limit for uploaded photos?,information,,en
+E063,Does it support signing in with a Google account?,information,,en
+E064,Can I export conversations as a spreadsheet?,information,,en
+E065,Какие документы нужны для регистрации?,information,,ru
+E066,Есть ли приложение для Android?,information,,ru
+E067,В каких странах доступен сервис?,information,,ru
+E068,Можно ли выгрузить историю в CSV?,information,,ru
+E069,Где находится ваш офис?,information,,ru
+E070,Қандай тілдер қолжетімді?,information,,kk
+E071,Құжаттарды қандай форматта жүктей аламын?,information,,kk
+E072,Тіркелу үшін не керек?,information,,kk
+E073,I cannot sign in after resetting my password.,support,,en
+E074,The app crashes when I upload a photo.,support,,en
+E075,My message is stuck and never gets delivered.,support,,en
+E076,I was billed twice for the same subscription.,support,,en
+E077,My verification code never arrived.,support,,en
+E078,The dashboard suddenly stopped loading.,support,,en
+E079,My notfications disappeared after the update.,support,,en
+E080,I still can't access my account; ticket REF4821.,support,REF4821,en
+E081,The upload fails again; see ticket REF6153.,support,REF6153,en
+E082,Could you check the failed payment in case REF7632?,support,REF7632,en
+E083,У меня пропала история сообщений.,support,,ru
+E084,Не получается войти после обновления.,support,,ru
+E085,По заявке REF2947 до сих пор не восстановили доступ.,support,REF2947,ru
+E086,Повторно списали деньги по обращению REF5316.,support,REF5316,ru
+E087,Помогите восстановить удалённый чат.,support,,ru
+E088,Қосымшаға кіре алмай жатырмын.,support,,kk
+E089,Растау коды келмей жатыр.,support,,kk
+E090,REF8074 өтініміндегі ақау әлі шешілген жоқ.,support,REF8074,kk
+E091,asdf qwer zzzz,fallback,,en
+E092,Tell me a joke about penguins.,fallback,,en
+E093,What is the capital of Brazil?,fallback,,en
+E094,The sky looks purple today.,fallback,,en
+E095,Who won the game yesterday?,fallback,,en
+E096,Write a poem about my cat.,fallback,,en
+E097,Here's a random string: xyzzy123.,fallback,,en
+E098,What should I cook for lunch?,fallback,,en
+E099,???,fallback,,en
+E100,Can you recommend a movie about dinosaurs?,fallback,,en
+E101,Какая погода в Алматы завтра?,fallback,,ru
+E102,Напиши песню про зиму.,fallback,,ru
+E103,Кто придумал шахматы?,fallback,,ru
+E104,Сегодня мне снился океан.,fallback,,ru
+E105,Сколько спутников у Марса?,fallback,,ru
+E106,Маған өлең жазып берші.,fallback,,kk
+E107,Бүгін ауа райы қандай болады?,fallback,,kk
+E108,Шахматты кім ойлап тапқан?,fallback,,kk

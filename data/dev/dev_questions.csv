@@ -1,0 +1,37 @@
+query_id,question,expected_intent,expected_case_ref,language
+D001,How much would the premium plan cost per user?,pricing,,en
+D002,Do you offer any discount for annual billing?,pricing,,en
+D003,What time do you close on Fridays?,business_hours,,en
+D004,Are you available on weekends?,business_hours,,en
+D005,I would like to arrange a demo for my team.,sales,,en
+D006,Who can I talk to about buying licenses?,sales,,en
+D007,What are the system requirements for the mobile app?,information,,en
+D008,Can you tell me more about your company?,information,,en
+D009,The app keeps crashing when I upload a photo.,support,,en
+D010,"My payment failed twice, please check case REF4821.",support,REF4821,en
+D011,What is the capital of France?,fallback,,en
+D012,asdkjh qwe zzz,fallback,,en
+D013,Сколько будет стоить тариф для пяти сотрудников?,pricing,,ru
+D014,Есть ли скидки при оплате за год?,pricing,,ru
+D015,До скольки вы работаете в пятницу?,business_hours,,ru
+D016,Вы открыты в выходные?,business_hours,,ru
+D017,Хочу заказать демонстрацию для нашей команды.,sales,,ru
+D018,Как связаться с вашим менеджером по продажам?,sales,,ru
+D019,Расскажите подробнее о возможностях вашего продукта.,information,,ru
+D020,Какие требования к аккаунту для подключения?,information,,ru
+D021,"Приложение вылетает при загрузке файла, обращение REF3057.",support,REF3057,ru
+D022,"Не могу войти в личный кабинет, выдает ошибку.",support,,ru
+D023,Какая сегодня погода в Париже?,fallback,,ru
+D024,"Просто проверяю, как это выглядит.",fallback,,ru
+D025,Айлық тариф қанша тұрады?,pricing,,kk
+D026,Жылдық төлемге жеңілдік бар ма?,pricing,,kk
+D027,Жұма күні сағат нешеге дейін жұмыс істейсіздер?,business_hours,,kk
+D028,Демалыс күндері ашық па?,business_hours,,kk
+D029,Командамызға демо көрсетуді тапсырыс бергім келеді.,sales,,kk
+D030,Сату бөлімімен қалай байланысуға болады?,sales,,kk
+D031,Өнімнің мүмкіндіктері туралы толығырақ айтып беріңіздерші.,information,,kk
+D032,Аккаунт ашуға қандай талаптар бар?,information,,kk
+D033,"Қосымша жұмыс істемей тұр, REF7742 өтінішім бойынша.",support,REF7742,kk
+D034,"Жүйеге кіре алмаймын, қате шығып тұр.",support,,kk
+D035,Бүгін Парижде ауа райы қандай?,fallback,,kk
+D036,Жай ғана тексеріп көріп отырмын.,fallback,,kk

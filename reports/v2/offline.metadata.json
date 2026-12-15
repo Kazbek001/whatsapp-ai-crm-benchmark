@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "started_utc": "2026-12-15T10:50:08.950179+00:00",
+  "systems": [
+    "rules_v1",
+    "rules_v2"
+  ],
+  "server": null,
+  "config": {
+    "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+    "runner": "llama.cpp b6500",
+    "dataset": "data/eval/evaluation_questions.csv",
+    "seed": 42,
+    "repetitions": 3,
+    "concurrency_levels": [
+      1,
+      2,
+      4
+    ],
+    "warmup_requests_per_level": 4,
+    "timeout_seconds": 30,
+    "temperature": 0.0,
+    "load_queries_per_intent": 4,
+    "thresholds": {
+      "p95_latency_max_ms": 5000,
+      "error_rate_max_percent": 5,
+      "crm_completeness_min_percent": 90,
+      "practical_gain_min_pp": 10
+    },
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "max_tokens": 40,
+    "bootstraps": 2000
+  },
+  "load_ids": [
+    "E106",
+    "E076",
+    "E094",
+    "E036",
+    "E070",
+    "E013",
+    "E047",
+    "E107",
+    "E087",
+    "E029",
+    "E053",
+    "E001",
+    "E090",
+    "E055",
+    "E016",
+    "E022",
+    "E105",
+    "E054",
+    "E064",
+    "E030",
+    "E002",
+    "E045",
+    "E083",
+    "E065"
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "visible_cpu_count": 3,
+  "cpu_max": "200000 100000",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "assistant/__init__.py": "0a589df21d12e63beb06e24b505aef0ffc4243bafd55925d74cb0af6d8240e80",
+    "assistant/__main__.py": "318c9346dea9ff96fc0c4245fa6bfb86bf2197f8a15d1e92136bf63e209496ad",
+    "assistant/crm.py": "b94b6fd7455bd983d13bc46b73f00684f1b3995955766bae55ef0ff1104c4af9",
+    "assistant/labels.py": "7ee2098c54f9405647eef245d003591def2459025e90bed1f6db1cc0e8235232",
+    "assistant/llm.py": "fe0880f040914caf9ba2fd5484f73888dac7e0e143a4b68d733cdae15ea86285",
+    "assistant/rules.py": "feec028247dd3989a1f2031b54104c53c0f78b5bddb33e07d0f5e9f0a9761518",
+    "assistant/service.py": "077aa46ae5a5b4ae818cb731fce541642db81f95ffb2fdf852ce024afa17aade",
+    "assistant/types.py": "502eeeee0b2bb0ba68969fc9d5fcfae97b5a38fc0ffaeef522b5d38c08067f58",
+    "benchmark/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "benchmark/analyze.py": "7592786dd3aab531d9d61bb32833902e8489d6720dbd38d34d79a4223e5b901e",
+    "benchmark/plots.py": "677c5ae6b286b004e9ebaefa86329280a0ef3f00e494a4ee5b19621bbc028885",
+    "benchmark/run.py": "c8282d655dc29f6e9049c72beff151cde09b29bb513e3bb9c664de51d630c9f7",
+    "benchmark/workload.py": "4fbb873b46330faa0d79c9598f1f16023a006e62726be3c420a62de6d73b6276",
+    "config.json": "7c99f1150415242059ca99da29c9d810059cfdadce352c055e7736096988e7a7",
+    "data/eval/evaluation_questions.csv": "d18573a758c6be9e28e7ba33b73209849fcb800bc98486c08939c609a166929c",
+    "docs/prompt.txt": "123ae6435b806cec26d5ce9e02e8b98ad2f601ab1f4543a0650eaed81522e26a"
+  },
+  "finished_utc": "2026-12-15T10:50:09.062500+00:00",
+  "log_sha256": "fb6dcf2b815f1b991b70835e5785d3f6c117517634b03a1c472d2d113ba68d85"
+}

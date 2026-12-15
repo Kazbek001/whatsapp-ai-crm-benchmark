@@ -1,0 +1,7 @@
+language,system,sum,count,accuracy_pct
+en,rules_v1,30,180,16.666666666666668
+en,rules_v2,174,180,96.66666666666667
+kk,rules_v1,9,54,16.666666666666668
+kk,rules_v2,54,54,100.0
+ru,rules_v1,15,90,16.666666666666668
+ru,rules_v2,90,90,100.0

@@ -1,0 +1,406 @@
+query_id,language,expected_intent,expected_case_ref,system,phase,concurrency,repetition,predicted_intent,predicted_case_ref,latency_ms,status,error_type,error_detail,raw_reply,success,correct,has_reference,crm_correct,question
+H017,en,support,,rules_v1,evaluation,1,1,fallback,,0.007939,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H049,kk,pricing,,rules_v1,evaluation,1,1,fallback,,0.007425,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H014,en,information,,rules_v1,evaluation,1,1,fallback,,0.005824,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H037,ru,information,,rules_v1,evaluation,1,1,fallback,,0.005989,ok,,,,True,False,False,False,Объясните политику конфиденциальности для детей
+H001,en,pricing,,rules_v1,evaluation,1,1,fallback,,0.005598,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H058,kk,sales,,rules_v1,evaluation,1,1,fallback,,0.006014,ok,,,,True,False,False,False,Жаңа келісімшартқа қол қоюға дайынбыз
+H041,ru,support,,rules_v1,evaluation,1,1,fallback,,0.005503,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H036,ru,sales,,rules_v1,evaluation,1,1,fallback,,0.008688,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H026,ru,pricing,,rules_v1,evaluation,1,1,fallback,,0.005466,ok,,,,True,False,False,False,Есть ли доплата за ночные уведомления?
+H055,kk,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005475,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H019,en,support,REF8102,rules_v1,evaluation,1,1,fallback,,0.005434,ok,,,,True,False,True,False,"Following up on (REF8102), still no sound"
+H065,kk,support,,rules_v1,evaluation,1,1,fallback,,0.005142,ok,,,,True,False,False,False,Құпия сөзімді қалай жаңартамын?
+H008,en,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005037,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H007,en,business_hours,,rules_v1,evaluation,1,1,fallback,,0.00524,ok,,,,True,False,False,False,Are you closed for the spring festival?
+H054,kk,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005423,ok,,,,True,False,False,False,Бөлімше жұмада нешеде жабылады?
+H018,en,support,,rules_v1,evaluation,1,1,fallback,,0.005127,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H064,kk,information,,rules_v1,evaluation,1,1,fallback,,0.005366,ok,,,,True,False,False,False,Құпиялылық ережесін қайдан оқимын?
+H052,kk,pricing,,rules_v1,evaluation,1,1,fallback,,0.005244,ok,,,,True,False,False,False,Алғашқы кеңес тегін бе?
+H015,en,information,,rules_v1,evaluation,1,1,fallback,,0.005133,ok,,,,True,False,False,False,Do you have an integration with our accounting software?
+H066,kk,support,,rules_v1,evaluation,1,1,fallback,,0.005234,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H043,ru,support,REF8201,rules_v1,evaluation,1,1,fallback,,0.008562,ok,,,,True,False,True,False,Проверьте статус обращения Ref8201 пожалуйста
+H005,en,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005347,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H006,en,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005205,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H013,en,information,,rules_v1,evaluation,1,1,fallback,,0.005166,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H025,ru,pricing,,rules_v1,evaluation,1,1,fallback,,0.005453,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H029,ru,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005356,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H063,kk,information,,rules_v1,evaluation,1,1,fallback,,0.00515,ok,,,,True,False,False,False,Жаңа нұсқаның қандай мүмкіндіктері бар?
+H028,ru,pricing,,rules_v1,evaluation,1,1,fallback,,0.005381,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H032,ru,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005182,ok,,,,True,False,False,False,На праздники график меняется?
+H061,kk,information,,rules_v1,evaluation,1,1,fallback,,0.006608,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H034,ru,sales,,rules_v1,evaluation,1,1,fallback,,0.005852,ok,,,,True,False,False,False,Хотим заключить с вами договор на год
+H053,kk,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005292,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H003,en,pricing,,rules_v1,evaluation,1,1,fallback,,0.005405,ok,,,,True,False,False,False,"We aren't buying yet, could we get a quote in euros?"
+H044,ru,support,REF8202,rules_v1,evaluation,1,1,fallback,,0.005643,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H056,kk,business_hours,,rules_v1,evaluation,1,1,fallback,,0.00515,ok,,,,True,False,False,False,Қабылдау уақыты өзгерді ме?
+H057,kk,sales,,rules_v1,evaluation,1,1,fallback,,0.005221,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H060,kk,sales,,rules_v1,evaluation,1,1,fallback,,0.004881,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H067,kk,support,REF8301,rules_v1,evaluation,1,1,fallback,,0.005338,ok,,,,True,False,True,False,REF8301 өтінішім әлі қаралмады
+H050,kk,pricing,,rules_v1,evaluation,1,1,fallback,,0.005446,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H030,ru,business_hours,,rules_v1,evaluation,1,1,fallback,,0.005358,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H062,kk,information,,rules_v1,evaluation,1,1,fallback,,0.005026,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H035,ru,sales,,rules_v1,evaluation,1,1,fallback,,0.005119,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H042,ru,support,,rules_v1,evaluation,1,1,fallback,,0.005458,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H024,en,fallback,,rules_v1,evaluation,1,1,sales,,0.005507,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H033,ru,sales,,rules_v1,evaluation,1,1,fallback,,0.005202,ok,,,,True,False,False,False,Передайте мой номер менеджеру по продажам
+H016,en,information,,rules_v1,evaluation,1,1,support,,0.006149,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H010,en,sales,,rules_v1,evaluation,1,1,fallback,,0.005326,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H027,ru,pricing,,rules_v1,evaluation,1,1,fallback,,0.004994,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H002,en,pricing,,rules_v1,evaluation,1,1,fallback,,0.005143,ok,,,,True,False,False,False,What would five extra logins set us back?
+H059,kk,sales,,rules_v1,evaluation,1,1,fallback,,0.005314,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H051,kk,pricing,,rules_v1,evaluation,1,1,fallback,,0.005507,ok,,,,True,False,False,False,Жеткізу бағасы бөлек есептеле ме?
+H031,ru,business_hours,,rules_v1,evaluation,1,1,fallback,,0.029311,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H012,en,sales,,rules_v1,evaluation,1,1,fallback,,0.005195,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H020,en,support,REF8103,rules_v1,evaluation,1,1,fallback,,0.00578,ok,,,,True,False,True,False,The page goes blank when I save — ref8103
+H040,ru,information,,rules_v1,evaluation,1,1,fallback,,0.005142,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H021,en,fallback,,rules_v1,evaluation,1,1,business_hours,,0.004205,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H038,ru,information,,rules_v1,evaluation,1,1,fallback,,0.005532,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H068,kk,support,REF8302,rules_v1,evaluation,1,1,fallback,,0.005182,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H039,ru,information,,rules_v1,evaluation,1,1,fallback,,0.005337,ok,,,,True,False,False,False,Интересует совместимость с Linux
+H011,en,sales,,rules_v1,evaluation,1,1,fallback,,0.005555,ok,,,,True,False,False,False,Please send a contract for our second location
+H017,en,support,,rules_v2,evaluation,1,1,fallback,,0.068338,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H049,kk,pricing,,rules_v2,evaluation,1,1,fallback,,0.084374,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H014,en,information,,rules_v2,evaluation,1,1,fallback,,0.063697,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H055,kk,business_hours,,rules_v2,evaluation,1,1,fallback,,0.042276,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H008,en,business_hours,,rules_v2,evaluation,1,1,fallback,,0.056686,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H066,kk,support,,rules_v2,evaluation,1,1,fallback,,0.039035,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H005,en,business_hours,,rules_v2,evaluation,1,1,fallback,,0.054652,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H025,ru,pricing,,rules_v2,evaluation,1,1,fallback,,0.053318,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H029,ru,business_hours,,rules_v2,evaluation,1,1,fallback,,0.050979,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H028,ru,pricing,,rules_v2,evaluation,1,1,fallback,,0.062834,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H053,kk,business_hours,,rules_v2,evaluation,1,1,fallback,,0.048176,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H057,kk,sales,,rules_v2,evaluation,1,1,fallback,,0.051712,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H071,kk,fallback,,rules_v2,evaluation,1,1,business_hours,,0.044862,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H030,ru,business_hours,,rules_v2,evaluation,1,1,fallback,,0.055531,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H062,kk,information,,rules_v2,evaluation,1,1,fallback,,0.05609,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H035,ru,sales,,rules_v2,evaluation,1,1,fallback,,0.056145,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H042,ru,support,,rules_v2,evaluation,1,1,fallback,,0.045659,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H024,en,fallback,,rules_v2,evaluation,1,1,sales,,0.054471,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H016,en,information,,rules_v2,evaluation,1,1,fallback,,0.075409,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H010,en,sales,,rules_v2,evaluation,1,1,fallback,,0.0658,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H002,en,pricing,,rules_v2,evaluation,1,1,fallback,,0.055733,ok,,,,True,False,False,False,What would five extra logins set us back?
+H059,kk,sales,,rules_v2,evaluation,1,1,fallback,,0.044458,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H012,en,sales,,rules_v2,evaluation,1,1,pricing,,0.062718,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H046,ru,fallback,,rules_v2,evaluation,1,1,business_hours,,0.044249,ok,,,,True,False,False,False,Построй график функции синуса
+H040,ru,information,,rules_v2,evaluation,1,1,fallback,,0.0473,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H021,en,fallback,,rules_v2,evaluation,1,1,business_hours,,0.079841,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H038,ru,information,,rules_v2,evaluation,1,1,fallback,,0.052647,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H008,en,business_hours,,rules_v2,evaluation,1,2,fallback,,0.056014,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H030,ru,business_hours,,rules_v2,evaluation,1,2,fallback,,0.055113,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H028,ru,pricing,,rules_v2,evaluation,1,2,fallback,,0.061951,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H059,kk,sales,,rules_v2,evaluation,1,2,fallback,,0.043695,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H017,en,support,,rules_v2,evaluation,1,2,fallback,,0.054707,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H012,en,sales,,rules_v2,evaluation,1,2,pricing,,0.082015,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H049,kk,pricing,,rules_v2,evaluation,1,2,fallback,,0.058029,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H005,en,business_hours,,rules_v2,evaluation,1,2,fallback,,0.051164,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H071,kk,fallback,,rules_v2,evaluation,1,2,business_hours,,0.04334,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H024,en,fallback,,rules_v2,evaluation,1,2,sales,,0.050944,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H038,ru,information,,rules_v2,evaluation,1,2,fallback,,0.05253,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H046,ru,fallback,,rules_v2,evaluation,1,2,business_hours,,0.039569,ok,,,,True,False,False,False,Построй график функции синуса
+H042,ru,support,,rules_v2,evaluation,1,2,fallback,,0.503935,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H062,kk,information,,rules_v2,evaluation,1,2,fallback,,0.061813,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H014,en,information,,rules_v2,evaluation,1,2,fallback,,0.096007,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H035,ru,sales,,rules_v2,evaluation,1,2,fallback,,0.060903,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H057,kk,sales,,rules_v2,evaluation,1,2,fallback,,0.049858,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H021,en,fallback,,rules_v2,evaluation,1,2,business_hours,,0.054831,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H055,kk,business_hours,,rules_v2,evaluation,1,2,fallback,,0.062814,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H016,en,information,,rules_v2,evaluation,1,2,fallback,,0.144975,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H053,kk,business_hours,,rules_v2,evaluation,1,2,fallback,,0.049347,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H066,kk,support,,rules_v2,evaluation,1,2,fallback,,0.03788,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H029,ru,business_hours,,rules_v2,evaluation,1,2,fallback,,0.05098,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H025,ru,pricing,,rules_v2,evaluation,1,2,fallback,,0.04888,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H040,ru,information,,rules_v2,evaluation,1,2,fallback,,0.046013,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H010,en,sales,,rules_v2,evaluation,1,2,fallback,,0.065274,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H002,en,pricing,,rules_v2,evaluation,1,2,fallback,,0.051671,ok,,,,True,False,False,False,What would five extra logins set us back?
+H008,en,business_hours,,rules_v1,evaluation,1,2,fallback,,0.009947,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H030,ru,business_hours,,rules_v1,evaluation,1,2,fallback,,0.007143,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H033,ru,sales,,rules_v1,evaluation,1,2,fallback,,0.005477,ok,,,,True,False,False,False,Передайте мой номер менеджеру по продажам
+H027,ru,pricing,,rules_v1,evaluation,1,2,fallback,,0.004894,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H028,ru,pricing,,rules_v1,evaluation,1,2,fallback,,0.00514,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H059,kk,sales,,rules_v1,evaluation,1,2,fallback,,0.005362,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H017,en,support,,rules_v1,evaluation,1,2,fallback,,0.005085,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H050,kk,pricing,,rules_v1,evaluation,1,2,fallback,,0.005022,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H012,en,sales,,rules_v1,evaluation,1,2,fallback,,0.006938,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H018,en,support,,rules_v1,evaluation,1,2,fallback,,0.006153,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H049,kk,pricing,,rules_v1,evaluation,1,2,fallback,,0.00544,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H056,kk,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005074,ok,,,,True,False,False,False,Қабылдау уақыты өзгерді ме?
+H011,en,sales,,rules_v1,evaluation,1,2,fallback,,0.005096,ok,,,,True,False,False,False,Please send a contract for our second location
+H060,kk,sales,,rules_v1,evaluation,1,2,fallback,,0.005064,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H026,ru,pricing,,rules_v1,evaluation,1,2,fallback,,0.005074,ok,,,,True,False,False,False,Есть ли доплата за ночные уведомления?
+H032,ru,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005359,ok,,,,True,False,False,False,На праздники график меняется?
+H058,kk,sales,,rules_v1,evaluation,1,2,fallback,,0.005121,ok,,,,True,False,False,False,Жаңа келісімшартқа қол қоюға дайынбыз
+H067,kk,support,REF8301,rules_v1,evaluation,1,2,fallback,,0.005447,ok,,,,True,False,True,False,REF8301 өтінішім әлі қаралмады
+H005,en,business_hours,,rules_v1,evaluation,1,2,fallback,,0.004955,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H034,ru,sales,,rules_v1,evaluation,1,2,fallback,,0.005179,ok,,,,True,False,False,False,Хотим заключить с вами договор на год
+H037,ru,information,,rules_v1,evaluation,1,2,fallback,,0.005254,ok,,,,True,False,False,False,Объясните политику конфиденциальности для детей
+H007,en,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005531,ok,,,,True,False,False,False,Are you closed for the spring festival?
+H024,en,fallback,,rules_v1,evaluation,1,2,sales,,0.006551,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H038,ru,information,,rules_v1,evaluation,1,2,fallback,,0.005135,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H001,en,pricing,,rules_v1,evaluation,1,2,fallback,,0.005491,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H061,kk,information,,rules_v1,evaluation,1,2,fallback,,0.005447,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H054,kk,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005163,ok,,,,True,False,False,False,Бөлімше жұмада нешеде жабылады?
+H006,en,business_hours,,rules_v1,evaluation,1,2,fallback,,0.004819,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H042,ru,support,,rules_v1,evaluation,1,2,fallback,,0.005044,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H062,kk,information,,rules_v1,evaluation,1,2,fallback,,0.00511,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H014,en,information,,rules_v1,evaluation,1,2,fallback,,0.005056,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H035,ru,sales,,rules_v1,evaluation,1,2,fallback,,0.005174,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H064,kk,information,,rules_v1,evaluation,1,2,fallback,,0.023511,ok,,,,True,False,False,False,Құпиялылық ережесін қайдан оқимын?
+H003,en,pricing,,rules_v1,evaluation,1,2,fallback,,0.005056,ok,,,,True,False,False,False,"We aren't buying yet, could we get a quote in euros?"
+H057,kk,sales,,rules_v1,evaluation,1,2,fallback,,0.005217,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H013,en,information,,rules_v1,evaluation,1,2,fallback,,0.004831,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H021,en,fallback,,rules_v1,evaluation,1,2,business_hours,,0.004316,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H055,kk,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005397,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H016,en,information,,rules_v1,evaluation,1,2,support,,0.00587,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H065,kk,support,,rules_v1,evaluation,1,2,fallback,,0.005167,ok,,,,True,False,False,False,Құпия сөзімді қалай жаңартамын?
+H068,kk,support,REF8302,rules_v1,evaluation,1,2,fallback,,0.005,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H053,kk,business_hours,,rules_v1,evaluation,1,2,fallback,,0.004816,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H019,en,support,REF8102,rules_v1,evaluation,1,2,fallback,,0.004994,ok,,,,True,False,True,False,"Following up on (REF8102), still no sound"
+H041,ru,support,,rules_v1,evaluation,1,2,fallback,,0.004968,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H043,ru,support,REF8201,rules_v1,evaluation,1,2,fallback,,0.00541,ok,,,,True,False,True,False,Проверьте статус обращения Ref8201 пожалуйста
+H066,kk,support,,rules_v1,evaluation,1,2,fallback,,0.004796,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H031,ru,business_hours,,rules_v1,evaluation,1,2,fallback,,0.005206,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H063,kk,information,,rules_v1,evaluation,1,2,fallback,,0.005302,ok,,,,True,False,False,False,Жаңа нұсқаның қандай мүмкіндіктері бар?
+H044,ru,support,REF8202,rules_v1,evaluation,1,2,fallback,,0.006313,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H015,en,information,,rules_v1,evaluation,1,2,fallback,,0.005263,ok,,,,True,False,False,False,Do you have an integration with our accounting software?
+H051,kk,pricing,,rules_v1,evaluation,1,2,fallback,,0.005159,ok,,,,True,False,False,False,Жеткізу бағасы бөлек есептеле ме?
+H029,ru,business_hours,,rules_v1,evaluation,1,2,fallback,,0.00516,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H025,ru,pricing,,rules_v1,evaluation,1,2,fallback,,0.004978,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H040,ru,information,,rules_v1,evaluation,1,2,fallback,,0.005054,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H010,en,sales,,rules_v1,evaluation,1,2,fallback,,0.005404,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H002,en,pricing,,rules_v1,evaluation,1,2,fallback,,0.005104,ok,,,,True,False,False,False,What would five extra logins set us back?
+H052,kk,pricing,,rules_v1,evaluation,1,2,fallback,,0.005165,ok,,,,True,False,False,False,Алғашқы кеңес тегін бе?
+H020,en,support,REF8103,rules_v1,evaluation,1,2,fallback,,0.005745,ok,,,,True,False,True,False,The page goes blank when I save — ref8103
+H039,ru,information,,rules_v1,evaluation,1,2,fallback,,0.005236,ok,,,,True,False,False,False,Интересует совместимость с Linux
+H036,ru,sales,,rules_v1,evaluation,1,2,fallback,,0.005236,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H053,kk,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005017,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H059,kk,sales,,rules_v1,evaluation,1,3,fallback,,0.005024,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H040,ru,information,,rules_v1,evaluation,1,3,fallback,,0.00496,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H030,ru,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005193,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H015,en,information,,rules_v1,evaluation,1,3,fallback,,0.004566,ok,,,,True,False,False,False,Do you have an integration with our accounting software?
+H066,kk,support,,rules_v1,evaluation,1,3,fallback,,0.005558,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H013,en,information,,rules_v1,evaluation,1,3,fallback,,0.004947,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H016,en,information,,rules_v1,evaluation,1,3,support,,0.005315,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H007,en,business_hours,,rules_v1,evaluation,1,3,fallback,,0.004595,ok,,,,True,False,False,False,Are you closed for the spring festival?
+H005,en,business_hours,,rules_v1,evaluation,1,3,fallback,,0.004886,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H068,kk,support,REF8302,rules_v1,evaluation,1,3,fallback,,0.005123,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H001,en,pricing,,rules_v1,evaluation,1,3,fallback,,0.004853,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H019,en,support,REF8102,rules_v1,evaluation,1,3,fallback,,0.004805,ok,,,,True,False,True,False,"Following up on (REF8102), still no sound"
+H032,ru,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005094,ok,,,,True,False,False,False,На праздники график меняется?
+H025,ru,pricing,,rules_v1,evaluation,1,3,fallback,,0.004818,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H034,ru,sales,,rules_v1,evaluation,1,3,fallback,,0.005212,ok,,,,True,False,False,False,Хотим заключить с вами договор на год
+H062,kk,information,,rules_v1,evaluation,1,3,fallback,,0.005002,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H011,en,sales,,rules_v1,evaluation,1,3,fallback,,0.004892,ok,,,,True,False,False,False,Please send a contract for our second location
+H010,en,sales,,rules_v1,evaluation,1,3,fallback,,0.004873,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H003,en,pricing,,rules_v1,evaluation,1,3,fallback,,0.00502,ok,,,,True,False,False,False,"We aren't buying yet, could we get a quote in euros?"
+H033,ru,sales,,rules_v1,evaluation,1,3,fallback,,0.005494,ok,,,,True,False,False,False,Передайте мой номер менеджеру по продажам
+H061,kk,information,,rules_v1,evaluation,1,3,fallback,,0.005136,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H056,kk,business_hours,,rules_v1,evaluation,1,3,fallback,,0.004929,ok,,,,True,False,False,False,Қабылдау уақыты өзгерді ме?
+H031,ru,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005187,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H039,ru,information,,rules_v1,evaluation,1,3,fallback,,0.005162,ok,,,,True,False,False,False,Интересует совместимость с Linux
+H020,en,support,REF8103,rules_v1,evaluation,1,3,fallback,,0.005007,ok,,,,True,False,True,False,The page goes blank when I save — ref8103
+H058,kk,sales,,rules_v1,evaluation,1,3,fallback,,0.005526,ok,,,,True,False,False,False,Жаңа келісімшартқа қол қоюға дайынбыз
+H035,ru,sales,,rules_v1,evaluation,1,3,fallback,,0.004881,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H049,kk,pricing,,rules_v1,evaluation,1,3,fallback,,0.005082,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H026,ru,pricing,,rules_v1,evaluation,1,3,fallback,,0.00508,ok,,,,True,False,False,False,Есть ли доплата за ночные уведомления?
+H029,ru,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005083,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H042,ru,support,,rules_v1,evaluation,1,3,fallback,,0.005204,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H038,ru,information,,rules_v1,evaluation,1,3,fallback,,0.004999,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H014,en,information,,rules_v1,evaluation,1,3,fallback,,0.005278,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H027,ru,pricing,,rules_v1,evaluation,1,3,fallback,,0.005684,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H041,ru,support,,rules_v1,evaluation,1,3,fallback,,0.005216,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H028,ru,pricing,,rules_v1,evaluation,1,3,fallback,,0.005293,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H051,kk,pricing,,rules_v1,evaluation,1,3,fallback,,0.005049,ok,,,,True,False,False,False,Жеткізу бағасы бөлек есептеле ме?
+H024,en,fallback,,rules_v1,evaluation,1,3,sales,,0.004303,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H063,kk,information,,rules_v1,evaluation,1,3,fallback,,0.004928,ok,,,,True,False,False,False,Жаңа нұсқаның қандай мүмкіндіктері бар?
+H055,kk,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005251,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H052,kk,pricing,,rules_v1,evaluation,1,3,fallback,,0.004979,ok,,,,True,False,False,False,Алғашқы кеңес тегін бе?
+H064,kk,information,,rules_v1,evaluation,1,3,fallback,,0.005355,ok,,,,True,False,False,False,Құпиялылық ережесін қайдан оқимын?
+H036,ru,sales,,rules_v1,evaluation,1,3,fallback,,0.005173,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H017,en,support,,rules_v1,evaluation,1,3,fallback,,0.005118,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H002,en,pricing,,rules_v1,evaluation,1,3,fallback,,0.004741,ok,,,,True,False,False,False,What would five extra logins set us back?
+H057,kk,sales,,rules_v1,evaluation,1,3,fallback,,0.005126,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H065,kk,support,,rules_v1,evaluation,1,3,fallback,,0.005247,ok,,,,True,False,False,False,Құпия сөзімді қалай жаңартамын?
+H012,en,sales,,rules_v1,evaluation,1,3,fallback,,0.005213,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H050,kk,pricing,,rules_v1,evaluation,1,3,fallback,,0.005074,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H037,ru,information,,rules_v1,evaluation,1,3,fallback,,0.00499,ok,,,,True,False,False,False,Объясните политику конфиденциальности для детей
+H008,en,business_hours,,rules_v1,evaluation,1,3,fallback,,0.00498,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H043,ru,support,REF8201,rules_v1,evaluation,1,3,fallback,,0.005064,ok,,,,True,False,True,False,Проверьте статус обращения Ref8201 пожалуйста
+H067,kk,support,REF8301,rules_v1,evaluation,1,3,fallback,,0.005549,ok,,,,True,False,True,False,REF8301 өтінішім әлі қаралмады
+H054,kk,business_hours,,rules_v1,evaluation,1,3,fallback,,0.005453,ok,,,,True,False,False,False,Бөлімше жұмада нешеде жабылады?
+H044,ru,support,REF8202,rules_v1,evaluation,1,3,fallback,,0.005013,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H060,kk,sales,,rules_v1,evaluation,1,3,fallback,,0.004858,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H021,en,fallback,,rules_v1,evaluation,1,3,business_hours,,0.004388,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H018,en,support,,rules_v1,evaluation,1,3,fallback,,0.004702,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H006,en,business_hours,,rules_v1,evaluation,1,3,fallback,,0.004833,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H053,kk,business_hours,,rules_v2,evaluation,1,3,fallback,,0.062901,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H059,kk,sales,,rules_v2,evaluation,1,3,fallback,,0.047778,ok,,,,True,False,False,False,Сату жөніндегі маманға қосыңызшы
+H040,ru,information,,rules_v2,evaluation,1,3,fallback,,0.046702,ok,,,,True,False,False,False,Можно ли работать без интернета?
+H030,ru,business_hours,,rules_v2,evaluation,1,3,fallback,,0.090072,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H066,kk,support,,rules_v2,evaluation,1,3,fallback,,0.039395,ok,,,,True,False,False,False,Дыбыс мүлде шықпай қалды
+H016,en,information,,rules_v2,evaluation,1,3,fallback,,0.055362,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H005,en,business_hours,,rules_v2,evaluation,1,3,fallback,,0.050403,ok,,,,True,False,False,False,Anyone at reception between noon and two?
+H025,ru,pricing,,rules_v2,evaluation,1,3,fallback,,0.05279,ok,,,,True,False,False,False,Почём у вас пакет на полгода?
+H062,kk,information,,rules_v2,evaluation,1,3,fallback,,0.058128,ok,,,,True,False,False,False,Екі адам бір парақшаны пайдалана ала ма?
+H010,en,sales,,rules_v2,evaluation,1,3,fallback,,0.065635,ok,,,,True,False,False,False,We're ready to go ahead with the enterprise package
+H035,ru,sales,,rules_v2,evaluation,1,3,fallback,,0.05809,ok,,,,True,False,False,False,Кто может провести показ для руководства?
+H049,kk,pricing,,rules_v2,evaluation,1,3,fallback,,0.055565,ok,,,,True,False,False,False,Бір айға екі нөмір қоссақ қанша болады?
+H029,ru,business_hours,,rules_v2,evaluation,1,3,fallback,,0.050894,ok,,,,True,False,False,False,Можно застать консультанта после обеда?
+H042,ru,support,,rules_v2,evaluation,1,3,fallback,,0.048989,ok,,,,True,False,False,False,При печати вместо букв квадраты
+H038,ru,information,,rules_v2,evaluation,1,3,fallback,,0.048331,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H014,en,information,,rules_v2,evaluation,1,3,fallback,,0.079792,ok,,,,True,False,False,False,Is two factor authentication mandatory for guests?
+H028,ru,pricing,,rules_v2,evaluation,1,3,fallback,,0.100638,ok,,,,True,False,False,False,Сколько с нас возьмут за перенос контактов?
+H024,en,fallback,,rules_v2,evaluation,1,3,sales,,0.061069,ok,,,,True,False,False,False,Write me a sales slogan for a bakery
+H071,kk,fallback,,rules_v2,evaluation,1,3,business_hours,,0.043123,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H055,kk,business_hours,,rules_v2,evaluation,1,3,fallback,,0.041448,ok,,,,True,False,False,False,Түнде оператор жауап бере ме?
+H017,en,support,,rules_v2,evaluation,1,3,fallback,,0.077626,ok,,,,True,False,False,False,Locked out since I changed my phone number
+H002,en,pricing,,rules_v2,evaluation,1,3,fallback,,0.054518,ok,,,,True,False,False,False,What would five extra logins set us back?
+H057,kk,sales,,rules_v2,evaluation,1,3,fallback,,0.05016,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H012,en,sales,,rules_v2,evaluation,1,3,pricing,,0.064203,ok,,,,True,False,False,False,"No need for a quote, let me buy the upgrade now"
+H008,en,business_hours,,rules_v2,evaluation,1,3,fallback,,0.056728,ok,,,,True,False,False,False,How late is the hotline staffed on weekdays?
+H046,ru,fallback,,rules_v2,evaluation,1,3,business_hours,,0.042157,ok,,,,True,False,False,False,Построй график функции синуса
+H021,en,fallback,,rules_v2,evaluation,1,3,business_hours,,0.061879,ok,,,,True,False,False,False,How many hours are there in a leap year?
+H001,en,pricing,,rules_v1,evaluation,2,1,fallback,,0.010256,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H041,ru,support,,rules_v1,evaluation,2,1,fallback,,0.006817,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H036,ru,sales,,rules_v1,evaluation,2,1,fallback,,0.007423,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H018,en,support,,rules_v1,evaluation,2,1,fallback,,0.007971,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H006,en,business_hours,,rules_v1,evaluation,2,1,fallback,,0.005277,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H013,en,information,,rules_v1,evaluation,2,1,fallback,,0.007439,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H061,kk,information,,rules_v1,evaluation,2,1,fallback,,0.006055,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H053,kk,business_hours,,rules_v1,evaluation,2,1,fallback,,0.008384,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H044,ru,support,REF8202,rules_v1,evaluation,2,1,fallback,,0.006472,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H057,kk,sales,,rules_v1,evaluation,2,1,fallback,,0.007984,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H060,kk,sales,,rules_v1,evaluation,2,1,fallback,,0.006024,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H050,kk,pricing,,rules_v1,evaluation,2,1,fallback,,0.006275,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H030,ru,business_hours,,rules_v1,evaluation,2,1,fallback,,0.007578,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v1,evaluation,2,1,support,,0.009432,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H027,ru,pricing,,rules_v1,evaluation,2,1,fallback,,0.006432,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H031,ru,business_hours,,rules_v1,evaluation,2,1,fallback,,0.007833,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H038,ru,information,,rules_v1,evaluation,2,1,fallback,,0.007667,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H068,kk,support,REF8302,rules_v1,evaluation,2,1,fallback,,0.008146,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H053,kk,business_hours,,rules_v2,evaluation,2,1,fallback,,0.074552,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H057,kk,sales,,rules_v2,evaluation,2,1,fallback,,0.075648,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H071,kk,fallback,,rules_v2,evaluation,2,1,business_hours,,0.064661,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H030,ru,business_hours,,rules_v2,evaluation,2,1,fallback,,0.081286,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v2,evaluation,2,1,fallback,,0.083899,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H038,ru,information,,rules_v2,evaluation,2,1,fallback,,0.080187,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H030,ru,business_hours,,rules_v2,evaluation,2,2,fallback,,0.077265,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H071,kk,fallback,,rules_v2,evaluation,2,2,business_hours,,0.058069,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H038,ru,information,,rules_v2,evaluation,2,2,fallback,,0.049537,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H057,kk,sales,,rules_v2,evaluation,2,2,fallback,,0.078544,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H016,en,information,,rules_v2,evaluation,2,2,fallback,,0.084715,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H053,kk,business_hours,,rules_v2,evaluation,2,2,fallback,,0.071664,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v1,evaluation,2,2,fallback,,0.006243,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H027,ru,pricing,,rules_v1,evaluation,2,2,fallback,,0.010817,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H050,kk,pricing,,rules_v1,evaluation,2,2,fallback,,0.006605,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H018,en,support,,rules_v1,evaluation,2,2,fallback,,0.007735,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H060,kk,sales,,rules_v1,evaluation,2,2,fallback,,0.006167,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H038,ru,information,,rules_v1,evaluation,2,2,fallback,,0.006322,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H001,en,pricing,,rules_v1,evaluation,2,2,fallback,,0.008509,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H061,kk,information,,rules_v1,evaluation,2,2,fallback,,0.006552,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H006,en,business_hours,,rules_v1,evaluation,2,2,fallback,,0.007521,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H057,kk,sales,,rules_v1,evaluation,2,2,fallback,,0.007802,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H013,en,information,,rules_v1,evaluation,2,2,fallback,,0.006032,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H016,en,information,,rules_v1,evaluation,2,2,support,,0.009678,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H068,kk,support,REF8302,rules_v1,evaluation,2,2,fallback,,0.006079,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H053,kk,business_hours,,rules_v1,evaluation,2,2,fallback,,0.008126,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H041,ru,support,,rules_v1,evaluation,2,2,fallback,,0.005865,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H031,ru,business_hours,,rules_v1,evaluation,2,2,fallback,,0.007842,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H044,ru,support,REF8202,rules_v1,evaluation,2,2,fallback,,0.006506,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H036,ru,sales,,rules_v1,evaluation,2,2,fallback,,0.008181,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H053,kk,business_hours,,rules_v1,evaluation,2,3,fallback,,0.00583,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v1,evaluation,2,3,fallback,,0.008239,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H013,en,information,,rules_v1,evaluation,2,3,fallback,,0.005317,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H016,en,information,,rules_v1,evaluation,2,3,support,,0.007731,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H068,kk,support,REF8302,rules_v1,evaluation,2,3,fallback,,0.006333,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H001,en,pricing,,rules_v1,evaluation,2,3,fallback,,0.007206,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H061,kk,information,,rules_v1,evaluation,2,3,fallback,,0.007796,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H031,ru,business_hours,,rules_v1,evaluation,2,3,fallback,,0.005969,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H038,ru,information,,rules_v1,evaluation,2,3,fallback,,0.007725,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H027,ru,pricing,,rules_v1,evaluation,2,3,fallback,,0.006471,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H041,ru,support,,rules_v1,evaluation,2,3,fallback,,0.005446,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H036,ru,sales,,rules_v1,evaluation,2,3,fallback,,0.006677,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H057,kk,sales,,rules_v1,evaluation,2,3,fallback,,0.007316,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H050,kk,pricing,,rules_v1,evaluation,2,3,fallback,,0.006477,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H044,ru,support,REF8202,rules_v1,evaluation,2,3,fallback,,0.007713,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H060,kk,sales,,rules_v1,evaluation,2,3,fallback,,0.007588,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H018,en,support,,rules_v1,evaluation,2,3,fallback,,0.005668,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H006,en,business_hours,,rules_v1,evaluation,2,3,fallback,,0.007336,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H053,kk,business_hours,,rules_v2,evaluation,2,3,fallback,,0.071245,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v2,evaluation,2,3,fallback,,0.087452,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v2,evaluation,2,3,fallback,,0.083132,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H038,ru,information,,rules_v2,evaluation,2,3,fallback,,0.10783,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H071,kk,fallback,,rules_v2,evaluation,2,3,business_hours,,0.089242,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H057,kk,sales,,rules_v2,evaluation,2,3,fallback,,0.161019,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H001,en,pricing,,rules_v1,evaluation,4,1,fallback,,0.015744,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H041,ru,support,,rules_v1,evaluation,4,1,fallback,,0.008089,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H036,ru,sales,,rules_v1,evaluation,4,1,fallback,,0.005375,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H018,en,support,,rules_v1,evaluation,4,1,fallback,,0.008365,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H006,en,business_hours,,rules_v1,evaluation,4,1,fallback,,0.040012,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H013,en,information,,rules_v1,evaluation,4,1,fallback,,0.009266,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H061,kk,information,,rules_v1,evaluation,4,1,fallback,,0.012589,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H053,kk,business_hours,,rules_v1,evaluation,4,1,fallback,,0.007239,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H044,ru,support,REF8202,rules_v1,evaluation,4,1,fallback,,0.004708,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H057,kk,sales,,rules_v1,evaluation,4,1,fallback,,0.006017,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H060,kk,sales,,rules_v1,evaluation,4,1,fallback,,0.004405,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H050,kk,pricing,,rules_v1,evaluation,4,1,fallback,,0.008311,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H030,ru,business_hours,,rules_v1,evaluation,4,1,fallback,,0.009294,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v1,evaluation,4,1,support,,0.009581,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H027,ru,pricing,,rules_v1,evaluation,4,1,fallback,,0.003917,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H031,ru,business_hours,,rules_v1,evaluation,4,1,fallback,,0.00558,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H038,ru,information,,rules_v1,evaluation,4,1,fallback,,0.006611,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H068,kk,support,REF8302,rules_v1,evaluation,4,1,fallback,,0.008099,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H053,kk,business_hours,,rules_v2,evaluation,4,1,fallback,,0.064146,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H057,kk,sales,,rules_v2,evaluation,4,1,fallback,,0.136092,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H071,kk,fallback,,rules_v2,evaluation,4,1,business_hours,,0.095359,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H030,ru,business_hours,,rules_v2,evaluation,4,1,fallback,,0.059708,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v2,evaluation,4,1,fallback,,0.068017,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H038,ru,information,,rules_v2,evaluation,4,1,fallback,,0.102763,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H030,ru,business_hours,,rules_v2,evaluation,4,2,fallback,,0.053638,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H071,kk,fallback,,rules_v2,evaluation,4,2,business_hours,,0.095438,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H038,ru,information,,rules_v2,evaluation,4,2,fallback,,0.052978,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H057,kk,sales,,rules_v2,evaluation,4,2,fallback,,0.087573,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H016,en,information,,rules_v2,evaluation,4,2,fallback,,0.059543,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H053,kk,business_hours,,rules_v2,evaluation,4,2,fallback,,0.055603,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v1,evaluation,4,2,fallback,,0.004302,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H027,ru,pricing,,rules_v1,evaluation,4,2,fallback,,0.010847,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H050,kk,pricing,,rules_v1,evaluation,4,2,fallback,,0.005029,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H018,en,support,,rules_v1,evaluation,4,2,fallback,,0.013888,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H060,kk,sales,,rules_v1,evaluation,4,2,fallback,,0.015118,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H038,ru,information,,rules_v1,evaluation,4,2,fallback,,0.004148,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H001,en,pricing,,rules_v1,evaluation,4,2,fallback,,0.031855,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H061,kk,information,,rules_v1,evaluation,4,2,fallback,,0.007152,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H006,en,business_hours,,rules_v1,evaluation,4,2,fallback,,0.004322,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H057,kk,sales,,rules_v1,evaluation,4,2,fallback,,0.011838,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H013,en,information,,rules_v1,evaluation,4,2,fallback,,0.014986,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H016,en,information,,rules_v1,evaluation,4,2,support,,0.005996,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H068,kk,support,REF8302,rules_v1,evaluation,4,2,fallback,,0.00414,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H053,kk,business_hours,,rules_v1,evaluation,4,2,fallback,,0.00712,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H041,ru,support,,rules_v1,evaluation,4,2,fallback,,0.006457,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H031,ru,business_hours,,rules_v1,evaluation,4,2,fallback,,0.004922,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H044,ru,support,REF8202,rules_v1,evaluation,4,2,fallback,,0.003999,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H036,ru,sales,,rules_v1,evaluation,4,2,fallback,,0.005853,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H053,kk,business_hours,,rules_v1,evaluation,4,3,fallback,,0.00672,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v1,evaluation,4,3,fallback,,0.00448,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H013,en,information,,rules_v1,evaluation,4,3,fallback,,0.005993,ok,,,,True,False,False,False,How long do you keep deleted voice notes?
+H016,en,information,,rules_v1,evaluation,4,3,support,,0.011555,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H068,kk,support,REF8302,rules_v1,evaluation,4,3,fallback,,0.011425,ok,,,,True,False,True,False,Ақша екі рет алынды (REF8302)
+H001,en,pricing,,rules_v1,evaluation,4,3,fallback,,0.004061,ok,,,,True,False,False,False,Is there a surcharge for SMS reminders abroad?
+H061,kk,information,,rules_v1,evaluation,4,3,fallback,,0.005699,ok,,,,True,False,False,False,Деректерді қанша уақыт сақтайсыздар?
+H031,ru,business_hours,,rules_v1,evaluation,4,3,fallback,,0.006553,ok,,,,True,False,False,False,До скольки открыта касса по будням?
+H038,ru,information,,rules_v1,evaluation,4,3,fallback,,0.004399,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H027,ru,pricing,,rules_v1,evaluation,4,3,fallback,,0.005934,ok,,,,True,False,False,False,Меня интересует только стоимость без установки
+H041,ru,support,,rules_v1,evaluation,4,3,fallback,,0.012176,ok,,,,True,False,False,False,Забыла свой пароль от кабинета
+H036,ru,sales,,rules_v1,evaluation,4,3,fallback,,0.004393,ok,,,,True,False,False,False,Нам пока не нужна поддержка — хотим купить лицензии
+H057,kk,sales,,rules_v1,evaluation,4,3,fallback,,0.005584,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?
+H050,kk,pricing,,rules_v1,evaluation,4,3,fallback,,0.005079,ok,,,,True,False,False,False,Студенттерге арнайы тариф қарастырылған ба?
+H044,ru,support,REF8202,rules_v1,evaluation,4,3,fallback,,0.009806,ok,,,,True,False,True,False,Опять ошибка загрузки по делу REF8202
+H060,kk,sales,,rules_v1,evaluation,4,3,fallback,,0.004418,ok,,,,True,False,False,False,Менеджермен кездесуге жазылсам деп едім
+H018,en,support,,rules_v1,evaluation,4,3,fallback,,0.003667,ok,,,,True,False,False,False,Can you recover an admin account for me?
+H006,en,business_hours,,rules_v1,evaluation,4,3,fallback,,0.005571,ok,,,,True,False,False,False,When can our accountant visit the branch?
+H053,kk,business_hours,,rules_v2,evaluation,4,3,fallback,,0.069826,ok,,,,True,False,False,False,Түскі үзіліс қай кезде басталады?
+H030,ru,business_hours,,rules_v2,evaluation,4,3,fallback,,0.143757,ok,,,,True,False,False,False,В какие дни у вас приём граждан?
+H016,en,information,,rules_v2,evaluation,4,3,fallback,,0.086699,ok,,,,True,False,False,False,"I don't want a demo, just a list of supported currencies"
+H038,ru,information,,rules_v2,evaluation,4,3,fallback,,0.064353,ok,,,,True,False,False,False,Кто видит личные заметки сотрудников?
+H071,kk,fallback,,rules_v2,evaluation,4,3,business_hours,,0.050124,ok,,,,True,False,False,False,Келесі демалыста тауға барамыз
+H057,kk,sales,,rules_v2,evaluation,4,3,fallback,,0.053119,ok,,,,True,False,False,False,Директорға таныстырылым өткізуге бола ма?

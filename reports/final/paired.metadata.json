@@ -1,0 +1,102 @@
+{
+  "schema_version": 3,
+  "dataset_key": "holdout",
+  "barrier_timeout_s": 30.0,
+  "started_utc": "2026-12-15T11:45:58.567941+00:00",
+  "systems": [
+    "rules_v1",
+    "rules_v2",
+    "llm"
+  ],
+  "server": {
+    "endpoint": "http://127.0.0.1:8090/v1/chat/completions",
+    "alias": "qwen",
+    "gguf_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "slots": 4,
+    "build_info": "b6500-a7a98e0f"
+  },
+  "config": {
+    "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+    "runner": "llama.cpp b6500",
+    "dataset": "data/holdout/questions.csv",
+    "seed": 42,
+    "repetitions": 3,
+    "concurrency_levels": [
+      1,
+      2,
+      4
+    ],
+    "warmup_requests_per_level": 4,
+    "timeout_seconds": 30,
+    "temperature": 0.0,
+    "load_queries_per_intent": 4,
+    "thresholds": {
+      "p95_latency_max_ms": 5000,
+      "error_rate_max_percent": 5,
+      "crm_completeness_min_percent": 90,
+      "practical_gain_min_pp": 10
+    },
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "max_tokens": 40,
+    "bootstraps": 2000
+  },
+  "load_ids": [
+    "H061",
+    "H045",
+    "H068",
+    "H018",
+    "H041",
+    "H060",
+    "H044",
+    "H038",
+    "H053",
+    "H001",
+    "H023",
+    "H036",
+    "H071",
+    "H030",
+    "H004",
+    "H013",
+    "H027",
+    "H050",
+    "H070",
+    "H031",
+    "H006",
+    "H009",
+    "H057",
+    "H016"
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "visible_cpu_count": 3,
+  "cpu_max": "200000 100000",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "sha256": {
+    "assistant/__init__.py": "0a589df21d12e63beb06e24b505aef0ffc4243bafd55925d74cb0af6d8240e80",
+    "assistant/__main__.py": "318c9346dea9ff96fc0c4245fa6bfb86bf2197f8a15d1e92136bf63e209496ad",
+    "assistant/crm.py": "b94b6fd7455bd983d13bc46b73f00684f1b3995955766bae55ef0ff1104c4af9",
+    "assistant/labels.py": "7ee2098c54f9405647eef245d003591def2459025e90bed1f6db1cc0e8235232",
+    "assistant/llm.py": "fe0880f040914caf9ba2fd5484f73888dac7e0e143a4b68d733cdae15ea86285",
+    "assistant/rules.py": "876111cca2c38ff69caf8576abc638851f3b91ba8471be629668b3b5396471e9",
+    "assistant/service.py": "077aa46ae5a5b4ae818cb731fce541642db81f95ffb2fdf852ce024afa17aade",
+    "assistant/types.py": "502eeeee0b2bb0ba68969fc9d5fcfae97b5a38fc0ffaeef522b5d38c08067f58",
+    "benchmark/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "benchmark/analyze.py": "a9b6933a373d7b2d9fa0bb17d3679a17fe6d8ab7f6bd3c9e57c025ff733fb5cd",
+    "benchmark/integrity.py": "6d5e501f42bffd25ae31237da7dde9457af8bc2879ff93b6f7b8a9fd40530e7c",
+    "benchmark/plots.py": "e98b5102c916b5542ac022f97a2ae360cb3b089a12fcd3d2d3298dc24f0e44b3",
+    "benchmark/run.py": "f57fbf884656373f0fbca652bff36de6dabd639f2067c508d88da0e346a7730f",
+    "benchmark/workload.py": "cd87eac7a0bd60c9ba28178669791d24c57458804d6ccf656e5cc14bc7ba9285",
+    "config.json": "7c99f1150415242059ca99da29c9d810059cfdadce352c055e7736096988e7a7",
+    "data/holdout/questions.csv": "055d58c93e43c7ef1475c0f05b3ad67c895c4797b707d68280e057b83d3c5891",
+    "docs/prompt.txt": "123ae6435b806cec26d5ce9e02e8b98ad2f601ab1f4543a0650eaed81522e26a"
+  },
+  "finished_utc": "2026-12-15T11:52:03.721398+00:00",
+  "log_sha256": "193bc4ab22fa60cea988cc7c491eb27083d2d2b3c3bf70343df3f2cf447bd528"
+}
