@@ -1,0 +1,198 @@
++ sha256sum -c data/holdout/classifiers.sha256
+assistant/__init__.py: OK
+assistant/__main__.py: OK
+assistant/crm.py: OK
+assistant/labels.py: OK
+assistant/llm.py: OK
+assistant/rules.py: OK
+assistant/service.py: OK
+assistant/types.py: OK
+docs/prompt.txt: OK
+docs/annotation.md: OK
++ sha256sum -c data/holdout/datasets.sha256
+data/holdout/questions.csv: OK
+data/eval/challenge.csv: OK
+data/eval/evaluation_questions.csv: OK
+data/dev/contrast.csv: OK
+data/dev/dev_questions.csv: OK
+data/dev/legacy_10_questions.csv: OK
+data/dev/routing.csv: OK
++ python -m benchmark.run --offline --dataset holdout --preflight
+{
+  "server": null,
+  "queries": 72,
+  "matched": 24,
+  "systems": [
+    "rules_v1",
+    "rules_v2"
+  ]
+}
++ python -m benchmark.run --offline --dataset holdout --output reports/final/offline.jsonl
+reports/final/offline.jsonl
++ python -m benchmark.run --offline --dataset holdout --output runs/repeat.jsonl
+runs/repeat.jsonl
++ python -m benchmark.analyze reports/final/offline.jsonl --strict-source
+  scope  concurrency   system  queries  requests  correct  successes  errors  error_rate_pct  accuracy_pct  accuracy_ci_low_pct  accuracy_ci_high_pct  crm_required  crm_correct  crm_completeness_pct  crm_false_positives  mean_ms    sd_ms  median_ms   p25_ms   p75_ms  median_ci_low_ms  median_ci_high_ms   p95_ms   p99_ms
+primary            1 rules_v1       72       216       36        216       0             0.0     16.666667             8.333333             26.388889            18            0                   0.0                    0 0.005473 0.002158   0.005170 0.005012 0.005411          0.005137           0.005206 0.006565 0.009758
+primary            1 rules_v2       72       216      135        216       0             0.0     62.500000            51.388889             73.611111            18           18                 100.0                    0 0.061946 0.048441   0.053844 0.048076 0.061365          0.052421           0.056080 0.095997 0.150780
+       a        b  queries  delta_pp  ci_low_pp  ci_high_pp  a_only  b_only  p_one_sided_a_better  p_two_sided  p_two_sided_holm
+rules_v2 rules_v1       72 45.833333  33.298611   58.333333      35       2          5.122274e-09 1.024455e-08      1.024455e-08
++ python -m scripts.check_repeat reports/final/offline.jsonl runs/repeat.jsonl
+Matched 744 records excluding latency
++ python -m scripts.check_repeat reports/final/paired.jsonl reports/final/offline.jsonl --shared-rules
+Matched 744 records excluding latency
++ python -m benchmark.analyze reports/v2/offline.jsonl --archive --out runs/previous
+/workspace/work/final/CRM-v2/project/benchmark/analyze.py:99: RuntimeWarning: Archived analysis only. Capture source mismatch: modified file assistant/rules.py, modified file benchmark/analyze.py, unrecorded file benchmark/integrity.py, modified file benchmark/plots.py, modified file benchmark/run.py, modified file benchmark/workload.py
+  verify_sources(hashes, name, strict=strict_source)
+  scope  concurrency   system  queries  requests  correct  successes  errors  error_rate_pct  accuracy_pct  accuracy_ci_low_pct  accuracy_ci_high_pct  crm_required  crm_correct  crm_completeness_pct  crm_false_positives  mean_ms    sd_ms  median_ms   p25_ms   p75_ms  median_ci_low_ms  median_ci_high_ms   p95_ms   p99_ms
+primary            1 rules_v1      108       324       54        324       0             0.0     16.666667            10.185185             24.074074            18            0                   0.0                    0 0.007527 0.006814   0.006822 0.006523 0.007070          0.006742           0.006884 0.007810 0.012459
+primary            1 rules_v2      108       324      318        324       0             0.0     98.148148            95.370370            100.000000            18           18                 100.0                    0 0.065041 0.024645   0.061110 0.052806 0.070666          0.058362           0.063867 0.098038 0.128345
+       a        b  queries  delta_pp  ci_low_pp  ci_high_pp  a_only  b_only  p_one_sided_a_better  p_two_sided  p_two_sided_holm
+rules_v2 rules_v1      108 81.481481  74.074074   88.888889      88       0          3.231174e-27 6.462349e-27      6.462349e-27
++ cmp reports/v2/offline/tables/metrics_summary.csv runs/previous/tables/metrics_summary.csv
++ python -m benchmark.analyze reports/final/paired.jsonl --strict-source --out runs/replay
+  scope  concurrency   system  queries  requests  correct  successes  errors  error_rate_pct  accuracy_pct  accuracy_ci_low_pct  accuracy_ci_high_pct  crm_required  crm_correct  crm_completeness_pct  crm_false_positives     mean_ms      sd_ms   median_ms     p25_ms      p75_ms  median_ci_low_ms  median_ci_high_ms      p95_ms      p99_ms
+primary            1      llm       72       216       84        204      12        5.555556     38.888889            27.777778             50.000000            18            3             16.666667                    3 1105.208754 176.543547 1094.598333 989.287176 1227.479240       1036.584555        1159.747954 1378.301702 1491.579542
+primary            1 rules_v1       72       216       36        216       0        0.000000     16.666667             8.333333             26.388889            18            0              0.000000                    0    0.007724   0.010086    0.005644   0.004805    0.007063          0.005296           0.005811    0.021722    0.045977
+primary            1 rules_v2       72       216      135        216       0        0.000000     62.500000            51.388889             73.611111            18           18            100.000000                    0    0.092726   0.167382    0.071632   0.058972    0.084191          0.067451           0.075204    0.164600    0.397977
+       a        b  queries   delta_pp  ci_low_pp  ci_high_pp  a_only  b_only  p_one_sided_a_better  p_two_sided  p_two_sided_holm
+rules_v2 rules_v1       72  45.833333  33.298611   58.333333      35       2          5.122274e-09 1.024455e-08      3.073364e-08
+     llm rules_v1       72  22.222222   6.944444   37.500000      26      10          5.665492e-03 1.133098e-02      2.266197e-02
+     llm rules_v2       72 -23.611111 -40.277778   -6.944444      12      29          9.978380e-01 1.150779e-02      2.266197e-02
++ diff -r reports/final/paired/tables runs/replay/tables
++ python -m scripts.verify_results
+test_run.jsonl llm minus rule_based verified [22.22222222222222, 8.333333333333332, 35.18518518518518, 42, 18, 0.001335218141403533]
+offline.jsonl rules_v2 minus rules_v1 verified [81.48148148148148, 74.07407407407408, 88.88888888888889, 88, 0, 3.2311742677852644e-27]
+paired.jsonl rules_v2 minus rules_v1 verified [45.833333333333336, 33.29861111111111, 58.333333333333336, 35, 2, 5.122274160385132e-09]
+paired.jsonl llm minus rules_v1 verified [22.22222222222222, 6.944444444444445, 37.5, 26, 10, 0.005665492091793567]
+paired.jsonl llm minus rules_v2 verified [-23.61111111111111, -40.27777777777778, -6.944444444444445, 12, 29, 0.9978379975327698]
+offline.jsonl rules_v2 minus rules_v1 verified [45.833333333333336, 33.29861111111111, 58.333333333333336, 35, 2, 5.122274160385132e-09]
++ python -m scripts.check_data
+data/holdout/questions.csv 72 {'en': 24, 'ru': 24, 'kk': 24} {'pricing': 12, 'business_hours': 12, 'sales': 12, 'information': 12, 'support': 12, 'fallback': 12}
+data/eval/challenge.csv 36 {'en': 12, 'ru': 12, 'kk': 12} {'pricing': 6, 'business_hours': 6, 'sales': 6, 'information': 6, 'support': 6, 'fallback': 6}
+data/eval/evaluation_questions.csv 108 {'en': 60, 'ru': 30, 'kk': 18} {'pricing': 18, 'business_hours': 18, 'sales': 18, 'information': 18, 'support': 18, 'fallback': 18}
+data/dev/contrast.csv 18 {'en': 6, 'ru': 6, 'kk': 6} {'pricing': 3, 'business_hours': 3, 'sales': 3, 'information': 3, 'support': 3, 'fallback': 3}
+data/dev/dev_questions.csv 36 {'en': 12, 'ru': 12, 'kk': 12} {'pricing': 6, 'business_hours': 6, 'sales': 6, 'information': 6, 'support': 6, 'fallback': 6}
+data/dev/legacy_10_questions.csv 10 {'en': 10} {'pricing': 2, 'business_hours': 2, 'sales': 1, 'information': 2, 'support': 2, 'fallback': 1}
+data/dev/routing.csv 24 {'ru': 8, 'en': 8, 'kk': 8} {'support': 5, 'information': 5, 'business_hours': 3, 'pricing': 5, 'sales': 3, 'fallback': 3}
+304 unique canonical IDs and texts. 51 CSV files parsed. Two historical mirrors confirmed.
++ python -m unittest discover -s tests -t . -v
+test_already_broken (tests.test_concurrency.BarrierTests.test_already_broken) ... ok
+test_classifier_exception_does_not_break_other_calls (tests.test_concurrency.BarrierTests.test_classifier_exception_does_not_break_other_calls) ... ok
+test_explicit_timeout_exception (tests.test_concurrency.BarrierTests.test_explicit_timeout_exception) ... ok
+test_last_worker_dies_before_barrier (tests.test_concurrency.BarrierTests.test_last_worker_dies_before_barrier) ... ok
+test_normal_workers (tests.test_concurrency.BarrierTests.test_normal_workers) ... ok
+test_submission_failure_releases_peers (tests.test_concurrency.BarrierTests.test_submission_failure_releases_peers) ... ok
+test_timeout_without_peer (tests.test_concurrency.BarrierTests.test_timeout_without_peer) ... ok
+test_envelope (tests.test_contracts.ClientTest.test_envelope) ... ok
+test_network_errors (tests.test_contracts.ClientTest.test_network_errors) ... ok
+test_preflight (tests.test_contracts.ClientTest.test_preflight) ... ok
+test_schema (tests.test_contracts.ClientTest.test_schema) ... ok
+test_bad_input (tests.test_contracts.RoutingTest.test_bad_input) ... ok
+test_crm_boundaries (tests.test_contracts.RoutingTest.test_crm_boundaries) ... ok
+test_every_language_and_intent (tests.test_contracts.RoutingTest.test_every_language_and_intent) ... ok
+test_measure_never_substitutes_rules (tests.test_contracts.RoutingTest.test_measure_never_substitutes_rules) ... ok
+test_normalization_conflict_and_negation (tests.test_contracts.RoutingTest.test_normalization_conflict_and_negation) ... ok
+test_unknown_primary_and_secondary (tests.test_contracts.RoutingTest.test_unknown_primary_and_secondary) ... ok
+test_offline_contract_and_corruption (tests.test_design.CaptureTest.test_offline_contract_and_corruption) ... ok
+test_csv_contract (tests.test_design.DesignTest.test_csv_contract) ... ok
+test_exact_matching_and_order (tests.test_design.DesignTest.test_exact_matching_and_order) ... ok
+test_subset (tests.test_design.DesignTest.test_subset) ... ok
+test_bootstrap_seed_and_unit (tests.test_design.StatisticsTest.test_bootstrap_seed_and_unit) ... ok
+test_failure_denominators_and_percentiles (tests.test_design.StatisticsTest.test_failure_denominators_and_percentiles) ... ok
+test_holm_respects_pair_order (tests.test_design.StatisticsTest.test_holm_respects_pair_order) ... ok
+test_paired_and_exact (tests.test_design.StatisticsTest.test_paired_and_exact) ... ok
+test_data_integrity (tests.test_holdout.HoldoutTests.test_data_integrity) ... ok
+test_frozen_digest (tests.test_holdout.HoldoutTests.test_frozen_digest) ... ok
+test_offline_preflight_never_collects (tests.test_holdout.HoldoutTests.test_offline_preflight_never_collects) ... ok
+test_request_contract (tests.test_holdout.HoldoutTests.test_request_contract) ... ok
+test_strata_and_replay (tests.test_holdout.HoldoutTests.test_strata_and_replay) ... ok
+test_wrong_build_or_slots (tests.test_holdout.HoldoutTests.test_wrong_build_or_slots) ... ok
+test_archive_still_requires_valid_log_and_dataset (tests.test_integrity.IntegrityTest.test_archive_still_requires_valid_log_and_dataset) ... ok
+test_archived_v2 (tests.test_integrity.IntegrityTest.test_archived_v2) ... ok
+test_match (tests.test_integrity.IntegrityTest.test_match) ... ok
+test_missing_file (tests.test_integrity.IntegrityTest.test_missing_file) ... ok
+test_missing_hash_and_changed_prompt (tests.test_integrity.IntegrityTest.test_missing_hash_and_changed_prompt) ... ok
+test_missing_sidecar (tests.test_integrity.IntegrityTest.test_missing_sidecar) ... ok
+test_modified_source (tests.test_integrity.IntegrityTest.test_modified_source) ... ok
+test_sync_failure_survives_roundtrip (tests.test_integrity.IntegrityTest.test_sync_failure_survives_roundtrip) ... ok
+test_v1_requires_separate_method (tests.test_integrity.IntegrityTest.test_v1_requires_separate_method) ... ok
+test_run_then_analyze_end_to_end_with_fake_server (tests.test_pipeline.PipelineTest.test_run_then_analyze_end_to_end_with_fake_server) ... ok
+test_evidence (tests.test_routing.DevelopmentTest.test_evidence) ... ok
+test_mixed_and_boundary (tests.test_routing.DevelopmentTest.test_mixed_and_boundary) ... ok
+test_policy_cases (tests.test_routing.DevelopmentTest.test_policy_cases) ... ok
+test_matches_every_prediction_logged_by_the_original_java_bot (tests.test_rules_and_crm.LegacyPortTest.test_matches_every_prediction_logged_by_the_original_java_bot)
+The Python port must reproduce the Java baseline exactly (396 logged rows). ... ok
+test_original_ten_question_sample_is_solved (tests.test_rules_and_crm.LegacyPortTest.test_original_ten_question_sample_is_solved) ... ok
+test_case_reference_is_extracted_only_when_present (tests.test_rules_and_crm.MultilingualRulesTest.test_case_reference_is_extracted_only_when_present) ... ok
+test_dev_set_accuracy (tests.test_rules_and_crm.MultilingualRulesTest.test_dev_set_accuracy) ... ok
+test_does_not_confuse_salesforce_with_sales (tests.test_rules_and_crm.MultilingualRulesTest.test_does_not_confuse_salesforce_with_sales) ... ok
+test_case_reference_comes_from_the_message_not_the_model (tests.test_service_and_llm.AssistantTest.test_case_reference_comes_from_the_message_not_the_model) ... ok
+test_falls_back_to_rules_when_model_fails (tests.test_service_and_llm.AssistantTest.test_falls_back_to_rules_when_model_fails) ... ok
+test_invalid_replies_raise_specific_errors (tests.test_service_and_llm.ParseTest.test_invalid_replies_raise_specific_errors) ... ok
+test_valid_reply (tests.test_service_and_llm.ParseTest.test_valid_reply) ... ok
+
+----------------------------------------------------------------------
+Ran 53 tests in 2.438s
+
+OK
+/tmp/tmpenp43i47/run.jsonl
++ python -m unittest tests.test_pipeline tests.test_design.CaptureTest -v
+test_run_then_analyze_end_to_end_with_fake_server (tests.test_pipeline.PipelineTest.test_run_then_analyze_end_to_end_with_fake_server) ... ok
+test_offline_contract_and_corruption (tests.test_design.CaptureTest.test_offline_contract_and_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.941s
+
+OK
+/tmp/tmp3na58vnm/run.jsonl
++ python -m unittest tests.test_concurrency -v
+test_already_broken (tests.test_concurrency.BarrierTests.test_already_broken) ... ok
+test_classifier_exception_does_not_break_other_calls (tests.test_concurrency.BarrierTests.test_classifier_exception_does_not_break_other_calls) ... ok
+test_explicit_timeout_exception (tests.test_concurrency.BarrierTests.test_explicit_timeout_exception) ... ok
+test_last_worker_dies_before_barrier (tests.test_concurrency.BarrierTests.test_last_worker_dies_before_barrier) ... ok
+test_normal_workers (tests.test_concurrency.BarrierTests.test_normal_workers) ... ok
+test_submission_failure_releases_peers (tests.test_concurrency.BarrierTests.test_submission_failure_releases_peers) ... ok
+test_timeout_without_peer (tests.test_concurrency.BarrierTests.test_timeout_without_peer) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.033s
+
+OK
++ python -m unittest tests.test_integrity -v
+test_archive_still_requires_valid_log_and_dataset (tests.test_integrity.IntegrityTest.test_archive_still_requires_valid_log_and_dataset) ... ok
+test_archived_v2 (tests.test_integrity.IntegrityTest.test_archived_v2) ... ok
+test_match (tests.test_integrity.IntegrityTest.test_match) ... ok
+test_missing_file (tests.test_integrity.IntegrityTest.test_missing_file) ... ok
+test_missing_hash_and_changed_prompt (tests.test_integrity.IntegrityTest.test_missing_hash_and_changed_prompt) ... ok
+test_missing_sidecar (tests.test_integrity.IntegrityTest.test_missing_sidecar) ... ok
+test_modified_source (tests.test_integrity.IntegrityTest.test_modified_source) ... ok
+test_sync_failure_survives_roundtrip (tests.test_integrity.IntegrityTest.test_sync_failure_survives_roundtrip) ... ok
+test_v1_requires_separate_method (tests.test_integrity.IntegrityTest.test_v1_requires_separate_method) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.377s
+
+OK
++ python -m unittest tests.test_holdout tests.test_routing -v
+test_data_integrity (tests.test_holdout.HoldoutTests.test_data_integrity) ... ok
+test_frozen_digest (tests.test_holdout.HoldoutTests.test_frozen_digest) ... ok
+test_offline_preflight_never_collects (tests.test_holdout.HoldoutTests.test_offline_preflight_never_collects) ... ok
+test_request_contract (tests.test_holdout.HoldoutTests.test_request_contract) ... ok
+test_strata_and_replay (tests.test_holdout.HoldoutTests.test_strata_and_replay) ... ok
+test_wrong_build_or_slots (tests.test_holdout.HoldoutTests.test_wrong_build_or_slots) ... ok
+test_evidence (tests.test_routing.DevelopmentTest.test_evidence) ... ok
+test_mixed_and_boundary (tests.test_routing.DevelopmentTest.test_mixed_and_boundary) ... ok
+test_policy_cases (tests.test_routing.DevelopmentTest.test_policy_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.031s
+
+OK
++ python -m compileall -q assistant benchmark scripts src tests
++ ruff check assistant benchmark tests scripts src
+All checks passed!
++ python -m scripts.check_java
+Matched Java and Python legacy intents on 144 messages
++ python -m benchmark.plots reports/final/paired.jsonl --strict-source --out runs/replay
++ diff -r reports/final/paired/figures runs/replay/figures

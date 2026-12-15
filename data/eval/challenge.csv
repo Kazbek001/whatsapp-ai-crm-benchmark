@@ -1,0 +1,37 @@
+query_id,question,expected_intent,expected_case_ref,language
+X01,What does adding a second branch do to our invoice?,pricing,,en
+X02,Are there fees for restoring a backup?,pricing,,en
+X03,Сколько будет стоить место для стажёра?,pricing,,ru
+X04,За перенос базы берёте деньги?,pricing,,ru
+X05,Қосымша нөмірдің құны қандай?,pricing,,kk
+X06,Жаңартуға ақша керек пе?,pricing,,kk
+X07,Can I visit before breakfast on Saturday?,business_hours,,en
+X08,Is anyone on duty overnight?,business_hours,,en
+X09,У вас круглосуточная линия?,business_hours,,ru
+X10,Вечером ещё принимаете клиентов?,business_hours,,ru
+X11,Кеңсе сенбі күні ашық бола ма?,business_hours,,kk
+X12,Кешкі алтыдан кейін қабылдайсыздар ма?,business_hours,,kk
+X13,Our charity is ready to buy a licence,sales,,en
+X14,Could someone ring me to finalise the deal?,sales,,en
+X15,Пришлите договор на подпись,sales,,ru
+X16,Хотим стать вашим дилером,sales,,ru
+X17,Біз он лицензия сатып алғымыз келеді,sales,,kk
+X18,Сатушымен сөйлессем бола ма?,sales,,kk
+X19,Is there documentation on archiving?,information,,en
+X20,Where do you store the backups?,information,,en
+X21,Какие есть возможности для аналитики?,information,,ru
+X22,Вы храните данные в Казахстане?,information,,ru
+X23,Жүйенің қауіпсіздігі туралы ақпарат беріңізші,information,,kk
+X24,Деректер қайда сақталады?,information,,kk
+X25,My receipt shows the wrong currency,support,,en
+X26,Please reopen ref9012 after the outage,support,REF9012,en
+X27,Шрифт стал нечитаемым после установки,support,,ru
+X28,По делу (Ref1117) опять сбой,support,REF1117,ru
+X29,Жеке кабинетім бос болып қалды,support,,kk
+X30,REF9033 бойынша жауап күтіп отырмын,support,REF9033,kk
+X31,Which languages did the Romans speak?,fallback,,en
+X32,Remind me to water my basil,fallback,,en
+X33,Сколько стоит билет на Луну?,fallback,,ru
+X34,Переведи слово облако на испанский,fallback,,ru
+X35,Сенбі күні қар жауа ма?,fallback,,kk
+X36,Кітап оқығым келеді,fallback,,kk

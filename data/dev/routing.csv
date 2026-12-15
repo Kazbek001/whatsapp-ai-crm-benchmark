@@ -1,0 +1,25 @@
+query_id,question,expected_intent,expected_case_ref,language
+R01,Как восстановить доступ?,support,,ru
+R02,How do I reset my password?,support,,en
+R03,What is your data retention policy?,information,,en
+R04,"Please do not contact sales, I want product information",information,,en
+R05,Құпиясөзімді ұмытып қалдым,support,,kk
+R06,Не связывайтесь с отделом продаж. Нужны сведения о хранении данных,information,,ru
+R07,Сату бөліміне хабарласпаңыз. Деректерді қалай сақтайсыздар?,information,,kk
+R08,Could we speak with someone outside business hours?,business_hours,,en
+R09,Как долго вы храните персональные данные?,information,,ru
+R10,Тіркелгіме кіруді қалпына келтіру керек,support,,kk
+R11,What would you bill us for cloud storage?,pricing,,en
+R12,Есть доплата за второго администратора?,pricing,,ru
+R13,Төлем мөлшері қандай?,pricing,,kk
+R14,Can someone get in touch to discuss a licence?,sales,,en
+R15,Хотим стать клиентом,sales,,ru
+R16,Келісімшарт жасасқым келеді,sales,,kk
+R17,В какое время можно прийти лично?,business_hours,,ru
+R18,Қай уақытта қабылдайсыздар?,business_hours,,kk
+R19,Don't call me,fallback,,en
+R20,Спасибо за ответ,fallback,,ru
+R21,Жақсы рақмет,fallback,,kk
+R22,Please don't contact support. I need a quote,pricing,,en
+R23,Не хочу демо. Как сбросить пароль?,support,,ru
+R24,Менеджер керек емес. Қызметтің бағасы қандай?,pricing,,kk

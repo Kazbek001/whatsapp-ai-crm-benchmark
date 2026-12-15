@@ -125,9 +125,11 @@ def run_system(pool, predictors, queries, system, phase, level, repetition, outp
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--endpoint", default="http://127.0.0.1:8080/v1/chat/completions")
-    parser.add_argument("--output", type=Path, default=ROOT / "data/raw/test_run.jsonl")
+    parser.add_argument("--output", type=Path, default=ROOT / "data/raw/local_run.jsonl")
     args = parser.parse_args()
 
+    if args.output.exists() or args.output.with_suffix(".metadata.json").exists():
+        parser.error("Choose an unused output name to preserve existing captures")
     model = llm_predictor(args.endpoint)
     model("Is your office open today?")  # Connectivity/schema preflight, outside the log.
     with (ROOT / CONFIG["dataset"]).open(encoding="utf-8", newline="") as file:
@@ -144,7 +146,7 @@ def main():
     ]
     args.output.parent.mkdir(parents=True, exist_ok=True)
     partial = args.output.with_suffix(".partial")
-    with partial.open("w", encoding="utf-8") as output:
+    with partial.open("x", encoding="utf-8") as output:
         with Baseline() as baseline_a, Baseline() as baseline_b:
             predictors = {"rule_based": [baseline_a, baseline_b], "llm": [model, model]}
             for level in CONFIG["concurrency_levels"]:
@@ -158,7 +160,8 @@ def main():
                             run_system(pool, predictors[system], evaluation, system,
                                        "evaluation", level, repetition, output)
                         print(f"Concurrency {level}, repetition {repetition} complete", flush=True)
-    partial.replace(args.output)
+    os.link(partial, args.output)
+    partial.unlink()
     cpu = platform.processor() or platform.machine()
     if Path("/proc/cpuinfo").exists():
         cpu = next(
@@ -177,7 +180,8 @@ def main():
         "model": CONFIG["model"],
         "runner": CONFIG["runner"],
     }
-    args.output.with_suffix(".metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
+    with args.output.with_suffix(".metadata.json").open("x", encoding="utf-8") as file:
+        json.dump(metadata, file, indent=2)
 
 
 if __name__ == "__main__":

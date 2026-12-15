@@ -1,0 +1,8 @@
+.git
+.venv
+.env*
+*.gguf
+**/__pycache__
+runs
+*.zip
+*.pem

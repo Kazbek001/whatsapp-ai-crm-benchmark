@@ -1,0 +1,25 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "runner": "llama.cpp b6500",
+  "dataset": "data/eval/evaluation_questions.csv",
+  "seed": 42,
+  "repetitions": 3,
+  "concurrency_levels": [
+    1,
+    2,
+    4
+  ],
+  "warmup_requests_per_level": 4,
+  "timeout_seconds": 30,
+  "temperature": 0.0,
+  "load_queries_per_intent": 4,
+  "thresholds": {
+    "p95_latency_max_ms": 5000,
+    "error_rate_max_percent": 5,
+    "crm_completeness_min_percent": 90,
+    "practical_gain_min_pp": 10
+  },
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "max_tokens": 40,
+  "bootstraps": 2000
+}

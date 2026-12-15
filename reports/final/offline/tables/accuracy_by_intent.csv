@@ -1,0 +1,13 @@
+expected_intent,system,sum,count,accuracy_pct
+business_hours,rules_v1,0,36,0.0
+business_hours,rules_v2,18,36,50.0
+fallback,rules_v1,30,36,83.33333333333333
+fallback,rules_v2,24,36,66.66666666666667
+information,rules_v1,0,36,0.0
+information,rules_v2,21,36,58.333333333333336
+pricing,rules_v1,3,36,8.333333333333334
+pricing,rules_v2,24,36,66.66666666666667
+sales,rules_v1,3,36,8.333333333333334
+sales,rules_v2,21,36,58.333333333333336
+support,rules_v1,0,36,0.0
+support,rules_v2,27,36,75.0

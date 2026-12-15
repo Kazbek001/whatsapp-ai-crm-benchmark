@@ -1,0 +1,73 @@
+query_id,question,expected_intent,expected_case_ref,language
+H001,Is there a surcharge for SMS reminders abroad?,pricing,,en
+H002,What would five extra logins set us back?,pricing,,en
+H003,"We aren't buying yet, could we get a quote in euros?",pricing,,en
+H004,Does the basic price already include VAT?,pricing,,en
+H005,Anyone at reception between noon and two?,business_hours,,en
+H006,When can our accountant visit the branch?,business_hours,,en
+H007,Are you closed for the spring festival?,business_hours,,en
+H008,How late is the hotline staffed on weekdays?,business_hours,,en
+H009,Could your sales team arrange a private walkthrough?,sales,,en
+H010,We're ready to go ahead with the enterprise package,sales,,en
+H011,Please send a contract for our second location,sales,,en
+H012,"No need for a quote, let me buy the upgrade now",sales,,en
+H013,How long do you keep deleted voice notes?,information,,en
+H014,Is two factor authentication mandatory for guests?,information,,en
+H015,Do you have an integration with our accounting software?,information,,en
+H016,"I don't want a demo, just a list of supported currencies",information,,en
+H017,Locked out since I changed my phone number,support,,en
+H018,Can you recover an admin account for me?,support,,en
+H019,"Following up on (REF8102), still no sound",support,REF8102,en
+H020,The page goes blank when I save — ref8103,support,REF8103,en
+H021,How many hours are there in a leap year?,fallback,,en
+H022,Could you translate good night into Italian?,fallback,,en
+H023,Sorry wrong chat,fallback,,en
+H024,Write me a sales slogan for a bakery,fallback,,en
+H025,Почём у вас пакет на полгода?,pricing,,ru
+H026,Есть ли доплата за ночные уведомления?,pricing,,ru
+H027,Меня интересует только стоимость без установки,pricing,,ru
+H028,Сколько с нас возьмут за перенос контактов?,pricing,,ru
+H029,Можно застать консультанта после обеда?,business_hours,,ru
+H030,В какие дни у вас приём граждан?,business_hours,,ru
+H031,До скольки открыта касса по будням?,business_hours,,ru
+H032,На праздники график меняется?,business_hours,,ru
+H033,Передайте мой номер менеджеру по продажам,sales,,ru
+H034,Хотим заключить с вами договор на год,sales,,ru
+H035,Кто может провести показ для руководства?,sales,,ru
+H036,Нам пока не нужна поддержка — хотим купить лицензии,sales,,ru
+H037,Объясните политику конфиденциальности для детей,information,,ru
+H038,Кто видит личные заметки сотрудников?,information,,ru
+H039,Интересует совместимость с Linux,information,,ru
+H040,Можно ли работать без интернета?,information,,ru
+H041,Забыла свой пароль от кабинета,support,,ru
+H042,При печати вместо букв квадраты,support,,ru
+H043,Проверьте статус обращения Ref8201 пожалуйста,support,REF8201,ru
+H044,Опять ошибка загрузки по делу REF8202,support,REF8202,ru
+H045,Где лучше отдохнуть летом?,fallback,,ru
+H046,Построй график функции синуса,fallback,,ru
+H047,Можешь придумать название для кафе?,fallback,,ru
+H048,Поздравь бабушку с днём рождения,fallback,,ru
+H049,Бір айға екі нөмір қоссақ қанша болады?,pricing,,kk
+H050,Студенттерге арнайы тариф қарастырылған ба?,pricing,,kk
+H051,Жеткізу бағасы бөлек есептеле ме?,pricing,,kk
+H052,Алғашқы кеңес тегін бе?,pricing,,kk
+H053,Түскі үзіліс қай кезде басталады?,business_hours,,kk
+H054,Бөлімше жұмада нешеде жабылады?,business_hours,,kk
+H055,Түнде оператор жауап бере ме?,business_hours,,kk
+H056,Қабылдау уақыты өзгерді ме?,business_hours,,kk
+H057,Директорға таныстырылым өткізуге бола ма?,sales,,kk
+H058,Жаңа келісімшартқа қол қоюға дайынбыз,sales,,kk
+H059,Сату жөніндегі маманға қосыңызшы,sales,,kk
+H060,Менеджермен кездесуге жазылсам деп едім,sales,,kk
+H061,Деректерді қанша уақыт сақтайсыздар?,information,,kk
+H062,Екі адам бір парақшаны пайдалана ала ма?,information,,kk
+H063,Жаңа нұсқаның қандай мүмкіндіктері бар?,information,,kk
+H064,Құпиялылық ережесін қайдан оқимын?,information,,kk
+H065,Құпия сөзімді қалай жаңартамын?,support,,kk
+H066,Дыбыс мүлде шықпай қалды,support,,kk
+H067,REF8301 өтінішім әлі қаралмады,support,REF8301,kk
+H068,Ақша екі рет алынды (REF8302),support,REF8302,kk
+H069,Маған ертегі айтып берші,fallback,,kk
+H070,Қазақ тілінде неше дауысты дыбыс бар?,fallback,,kk
+H071,Келесі демалыста тауға барамыз,fallback,,kk
+H072,Жаңбырдан кейін кемпірқосақ неге шығады?,fallback,,kk

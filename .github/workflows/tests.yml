@@ -1,0 +1,29 @@
+name: Python benchmark
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - run: python -m pip install -r requirements-v2.txt ruff==0.11.12
+      - run: ruff check assistant benchmark tests scripts src
+      - run: python -m unittest discover -s tests -t . -v
+      - run: python -m scripts.check_java
+      - run: python -m scripts.check_data
+      - run: python -m benchmark.run --offline --dataset holdout --output runs/ci.jsonl
+      - run: python -m scripts.check_repeat reports/final/offline.jsonl runs/ci.jsonl
+      - run: python -m benchmark.analyze reports/final/paired.jsonl --strict-source --out runs/replay
+      - run: python -m benchmark.analyze runs/ci.jsonl
+      - run: python -m benchmark.plots runs/ci.jsonl
+      - run: python -m scripts.verify_results
